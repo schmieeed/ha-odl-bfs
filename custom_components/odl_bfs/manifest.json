@@ -1,6 +1,9 @@
 {
   "domain": "odl_bfs",
   "name": "ODL Strahlung (BfS)",
+  "categories": [
+    "weather_alerts"
+  ],
   "codeowners": [
     "@schmieeed"
   ],
@@ -12,3 +15,4 @@
   "requirements": [],
   "version": "1.5.1"
 }
+
