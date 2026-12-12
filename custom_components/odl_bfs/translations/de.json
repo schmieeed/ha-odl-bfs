@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ODL-Messstelle auswählen",
+        "description": "Die Liste ist nach Entfernung zu deinem Zuhause sortiert. Du kannst auch einen Ortsnamen oder eine PLZ eintippen.",
+        "data": {
+          "kenn": "Messstelle"
+        }
+      }
+    },
+    "error": {
+      "unknown_station": "Diese Messstelle wurde nicht gefunden. Bitte aus der Liste wählen."
+    },
+    "abort": {
+      "already_configured": "Diese Messstelle ist bereits eingerichtet.",
+      "cannot_connect": "Der BfS-Server ist nicht erreichbar. Bitte später erneut versuchen.",
+      "no_stations": "Der BfS-Server hat keine Messstellen geliefert."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "dose_rate": {
+        "name": "Ortsdosisleistung"
+      },
+      "dose_rate_terrestrial": {
+        "name": "Ortsdosisleistung terrestrisch"
+      },
+      "dose_rate_cosmic": {
+        "name": "Ortsdosisleistung kosmisch"
+      },
+      "status": {
+        "name": "Status"
+      },
+      "last_measurement": {
+        "name": "Letzte Messung"
+      }
+    }
+  }
+}

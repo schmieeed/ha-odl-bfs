@@ -1,0 +1,14 @@
+{
+  "domain": "odl_bfs",
+  "name": "ODL Strahlung (BfS)",
+  "codeowners": [
+    "@schmieeed"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/schmieeed/ha-odl-bfs",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/schmieeed/ha-odl-bfs/issues",
+  "requirements": [],
+  "version": "1.5.1"
+}

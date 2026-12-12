@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Select ODL station",
+        "description": "The list is sorted by distance to your home. You can also type a place name or postal code.",
+        "data": {
+          "kenn": "Station"
+        }
+      }
+    },
+    "error": {
+      "unknown_station": "Station not found. Please pick one from the list."
+    },
+    "abort": {
+      "already_configured": "This station is already configured.",
+      "cannot_connect": "Cannot reach the BfS server. Please try again later.",
+      "no_stations": "The BfS server returned no stations."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "dose_rate": {
+        "name": "Dose rate"
+      },
+      "dose_rate_terrestrial": {
+        "name": "Terrestrial dose rate"
+      },
+      "dose_rate_cosmic": {
+        "name": "Cosmic dose rate"
+      },
+      "status": {
+        "name": "Status"
+      },
+      "last_measurement": {
+        "name": "Last measurement"
+      }
+    }
+  }
+}
