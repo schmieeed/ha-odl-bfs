@@ -25,6 +25,8 @@ zu deinem Zuhause sortiert ist.
 - Ort, PLZ, Höhe und Version in den Dienst-Informationen
 - Kein API-Schlüssel nötig
 
+<a href="https://www.buymeacoffee.com/schmieeed3" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+
 ## Installation
 
 ### Über HACS (empfohlen)
